@@ -1,1 +1,1 @@
-CS & Data Engineering student trying to survive
+CS & Data Engineering
