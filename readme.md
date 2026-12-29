@@ -1,1 +1,1 @@
-CS & Data Engineering student
+CS + Data Engineering & AI student
